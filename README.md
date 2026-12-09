@@ -1,4 +1,5 @@
 # shubham-demo
 this is my first repo
 <br>
-be learn a basic concept of jaba script
+I learn a basic concept of java script git 
+I started a DSA in C++ language 
